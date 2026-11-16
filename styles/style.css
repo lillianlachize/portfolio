@@ -104,6 +104,30 @@ h2 {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
+/* Le conteneur principal en Flexbox */
+.conteneur-images {
+    display: flex;
+    gap: 20px; /* L'espace entre les deux images */
+    justify-content: center; /* Centre le tout */
+    align-items: center; /* Aligne verticalement */
+    margin: 20px 0; /* Un peu d'espace en haut et en bas */
+}
+
+/* On donne la même largeur aux deux blocs */
+.conteneur-images article,
+.conteneur-images aside {
+    flex: 1; 
+    max-width: 400px; /* Largeur maximale pour ne pas prendre tout l'écran */
+}
+
+/* On force les images à faire la même taille */
+.conteneur-images img {
+    width: 100%; /* Prend toute la largeur de l'article/aside */
+    height: 250px; /* Fixe une hauteur identique pour les deux (tu peux modifier cette valeur) */
+    object-fit: cover; /* Coupe légèrement les bords si nécessaire pour ne pas écraser/déformer l'image */
+    border-radius: 8px; /* Optionnel : arrondit un peu les angles pour faire plus moderne */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optionnel : ajoute une petite ombre */
+}
 
 .subtitle {
     font-size: 1.5rem;
