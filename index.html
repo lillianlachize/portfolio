@@ -6,7 +6,6 @@
     <link rel="shortcut icon" type="image/x-icon" href="img/iconne.ico" />
     <title>| CV - Lillian Lachize |</title>
     <link rel="stylesheet" href="styles/style.css">
-    <link rel="stylesheet" href="styles/style-echecs.css">
 </head>
 <body>
 
@@ -251,8 +250,8 @@
                 <p><a href="./doc/serveur_web_client_debian.zip">Documentation et captures</a></p>
             </div>
             <div class="timeline-item">
-                <div class="job-title">Projets de développement (<a href="#calculatrice">calculatrice</a>, <a href="#echecs">jeu d'échecs</a>, <a href="#survival">Forest Survival</a>)</div>
-                <p>Réalisations présentées plus bas dans cette page. Elles illustrent ma pratique de HTML/CSS, JavaScript, Python et Git. <strong>Compétences :</strong> B1 Développer la présence en ligne ; B1 Travailler en mode projet.</p>
+                <div class="job-title">Projets de développement (<a href="page/calculatrice.html">calculatrice</a>, <a href="page/echecs.html">jeu d'échecs</a>, <a href="page/forest-survival.html">Forest Survival</a>)</div>
+                <p>Réalisations présentées chacune sur leur propre page. Elles illustrent ma pratique de HTML/CSS, JavaScript, Python et Git. <strong>Compétences :</strong> B1 Développer la présence en ligne ; B1 Travailler en mode projet.</p>
             </div>
             <div class="timeline-item">
                 <div class="job-title">Projet de développement de portfolio</div>
@@ -299,7 +298,7 @@
                 <a href="https://www.ssi.gouv.fr" target="_blank">ANSSI</a>,
                 <a href="https://www.cnil.fr" target="_blank">CNIL</a>.</p>
             <p><strong>Méthode :</strong> <em>[À compléter : outil de veille (Feedly, Inoreader...), fréquence, mots-clés, forme de la synthèse]</em></p>
-            <p><a href="veilletecnologie/veilletecnologie.html" target="_blank">Consulter ma veille technologique complète</a></p>
+            <p><a href="page/veilletecnologie.html">Consulter ma veille technologique complète</a></p>
         </section>
 
         <section class="section">
@@ -328,119 +327,29 @@
                 </li>
             </ul>
         </section>
-        <section class="section" style="text-align: center;">
-            <h2 id="calculatrice">Projet TP : La Calculatrice</h2>
-            <p style="margin-bottom: 20px;">Réalisation d'une calculatrice graphique via un tableau HTML.</p>
-            <table class="calculatrice">
-                <tr><td colspan="4" class="ecran">0</td></tr>
-                <tr><td class="chiffre">1</td><td class="chiffre">2</td><td class="chiffre">3</td><td class="operateur">+</td></tr>
-                <tr><td class="chiffre">4</td><td class="chiffre">5</td><td class="chiffre">6</td><td class="operateur">-</td></tr>
-                <tr><td class="chiffre">7</td><td class="chiffre">8</td><td class="chiffre">9</td><td class="operateur">&times;</td></tr>
-                <tr><td class="chiffre">0</td><td class="autre">(</td><td class="autre">)</td><td class="operateur">&divide;</td></tr>
-                <!-- <tr><td class="autre">&larr;</td><td class="autre">.</td><td colspan="2" class="egal">=</td></tr> -->
-                <tr>
-                    <td class="autre">&larr;</td>
-                    <td class="autre">.</td>
-                    <td  class="egal">=</td>
-                    <td  class="autre">c</td>
-                </tr>
-            </table>
-        </section>
-
-        <section class="section" style="text-align: center; position: relative;">
-            <h2 id="echecs">Projet TP : Jeu d'Échecs vs IA</h2>
-            <p style="margin-bottom: 10px;">Choisissez votre niveau de difficulté ou jouez à deux :</p>
-            
-            <div class="difficulty-selector">
-                <button class="btn-diff" data-level="pvp" title="Jouer sans IA (Humain vs Humain)">1 vs 1</button>
-                <button class="btn-diff" data-level="facile">Facile</button>
-                <button class="btn-diff selected" data-level="normal">Normal</button>
-                <button class="btn-diff" data-level="difficile">Difficile</button>
-                <button class="btn-diff" data-level="extreme">Extrême</button>
+        <section class="section" id="projets-dev">
+            <h2>Projets de développement</h2>
+            <p>Chaque projet dispose de sa propre page.</p>
+            <div class="timeline-item">
+                <div class="job-title">Projet TP : La Calculatrice</div>
+                <p>Réalisation d'une calculatrice graphique via un tableau HTML.</p>
+                <p><a href="page/calculatrice.html" class="btn" target="_blank">Voir le projet</a></p>
             </div>
-
-            <div class="info-tour">Tour actuel : <span id="tour-indicateur">BLANCS</span></div>
-
-            <table class="echiquier" id="plateau">
-                <tr>
-                    <td><div class="piece noir tour" data-type="tour" data-couleur="noir"></div></td>
-                    <td><div class="piece noir cavalier" data-type="cavalier" data-couleur="noir"></div></td>
-                    <td><div class="piece noir fou" data-type="fou" data-couleur="noir"></div></td>
-                    <td><div class="piece noir reine" data-type="reine" data-couleur="noir"></div></td>
-                    <td><div class="piece noir roi" data-type="roi" data-couleur="noir"></div></td>
-                    <td><div class="piece noir fou" data-type="fou" data-couleur="noir"></div></td>
-                    <td><div class="piece noir cavalier" data-type="cavalier" data-couleur="noir"></div></td>
-                    <td><div class="piece noir tour" data-type="tour" data-couleur="noir"></div></td>
-                </tr>
-                <tr>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
-                </tr>
-                
-                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-
-                <tr>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
-                </tr>
-                <tr>
-                    <td><div class="piece blanc tour" data-type="tour" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc cavalier" data-type="cavalier" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc fou" data-type="fou" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc reine" data-type="reine" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc roi" data-type="roi" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc fou" data-type="fou" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc cavalier" data-type="cavalier" data-couleur="blanc"></div></td>
-                    <td><div class="piece blanc tour" data-type="tour" data-couleur="blanc"></div></td>
-                </tr>
-            </table>
-        </section>
-
-    </div> 
-        <section class="section-gaming" class="section">
-            <h2 id="survival">Projet TP : Forest Survival</h2>
-            <p style="margin-bottom: 20px;">
-                Un jeu de survie développé initialement en Python, porté sur le Web.
-                <a href="script/Forest Survival.zip" download="Forest Survival.zip">Télécharger le jeu en python</a>
-            </p>
-            
-            <div id="gameContainer">
-                <canvas id="gameCanvas" width="800" height="600"></canvas>
-                <div id="ui-layer">
-                    <div id="ui-title">FOREST SURVIVAL</div>
-                    <div id="ui-subtitle">Survivez à l'apocalypse zombie!</div>
-                    <div class="level-buttons">
-                        <button class="level-btn" id="levelBtn1">Niveau 1</button>
-                        <button class="level-btn" id="levelBtn2">Niveau 2</button>
-                        <button class="level-btn" id="levelBtn3">Niveau 3</button>
-                    </div>
-                    <!-- Changement ici : ID "ui-desc" au lieu de "ui-subtitle" -->
-                    <div id="ui-desc" style="font-size: 16px; margin-bottom: 20px; color: #aaa;">
-                        Collectez toutes les rations pour survivre. Évitez les zombies ou trouvez une arme!
-                    </div>
-                    <button id="ui-btn">Jouer</button>
-                </div>
+            <div class="timeline-item">
+                <div class="job-title">Projet TP : Jeu d'Échecs vs IA</div>
+                <p>Jeu d'échecs jouable contre une IA (4 niveaux de difficulté) ou à deux.</p>
+                <p><a href="page/echecs.html" class="btn" target="_blank">Voir le projet</a></p>
+            </div>
+            <div class="timeline-item">
+                <div class="job-title">Projet TP : Forest Survival</div>
+                <p>Un jeu de survie développé initialement en Python, porté sur le Web.</p>
+                <p><a href="page/forest-survival.html" class="btn" target="_blank">Voir le projet</a></p>
             </div>
         </section>
-        
+
+    </div>
 
         <script src="script/script.js"></script>
-        <script src="script/forest survival.js"></script>
 
     <footer>
         <p>
@@ -448,13 +357,6 @@
             <a href="https://www.linkedin.com/in/lillian-lachize/" target="_blank">Me retrouver sur LinkedIn</a>
         </p>
     </footer>
-
-    <div id="ecran-victoire" class="modal-victoire">
-        <div class="contenu-victoire">
-            <h2 id="texte-victoire">Victoire !</h2>
-            <button onclick="location.reload()" class="btn-rejouer">Rejouer</button>
-        </div>
-    </div>
 
 </body>
 </html>

@@ -277,6 +277,9 @@ table.calculatrice {
     padding: 15px;
     box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
     margin: 0 auto;
+    /* Taille fixe : la calculatrice ne grandit plus avec le contenu de l'écran */
+    table-layout: fixed;
+    width: 314px;
 }
 
 table.calculatrice td {
@@ -309,6 +312,8 @@ table.calculatrice td:hover {
     text-shadow: 0 0 5px rgba(0, 212, 255, 0.5);
     pointer-events: none;
     border: 1px solid #333 !important;
+    overflow: hidden;
+    white-space: nowrap;
 }
 
 .egal { 
@@ -678,7 +683,9 @@ footer {
 }
 
 @media (max-width: 480px) {
+    table.calculatrice { width: 274px; }
     table.calculatrice td { width: 50px; height: 50px; font-size: 18px; }
+    .ecran { font-size: 22px !important; }
     .echiquier td { width: 34px; height: 34px; }
 }
 /* --- 14. forest-survival-wrapper --- */

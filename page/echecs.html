@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="../img/iconne.ico" />
+    <title>| Jeu d'Échecs - Lillian Lachize |</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/style-echecs.css">
+</head>
+<body>
+
+    <header>
+        <img src="../img/photo-LillianV2.png" alt="Photo de Lillian Lachize" class="profile-photo">
+        <h1>Lillian Lachize</h1>
+        <div class="subtitle">Étudiant en BTS SIO - Option SISR – Réseaux & Cybersécurité</div>
+
+        <div class="alert-box">
+            🚀 À la recherche de connaissances, <br> principalement dans le milieu informatique afin d'étoffer mes compétences.
+        </div>
+
+        <div class="contact-info">
+            <span>🔙 <a href="../index.html">Accueil </a></span>
+            <span>📨 <a href="mailto:lillianlachize.fr@gmail.com">
+            lillianlachize.fr@gmail.com</a></span>
+            <span>📞 07.67.98.51.58</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/lillian-lachize/" target="_blank">Mon LinkedIn</a></span>
+        </div>
+    </header>
+    <br>
+    <div class="container">
+
+        <section class="section" style="text-align: center; position: relative;">
+            <h2>Projet TP : Jeu d'Échecs vs IA</h2>
+            <p style="margin-bottom: 10px;">Choisissez votre niveau de difficulté ou jouez à deux :</p>
+            
+            <div class="difficulty-selector">
+                <button class="btn-diff" data-level="pvp" title="Jouer sans IA (Humain vs Humain)">1 vs 1</button>
+                <button class="btn-diff" data-level="facile">Facile</button>
+                <button class="btn-diff selected" data-level="normal">Normal</button>
+                <button class="btn-diff" data-level="difficile">Difficile</button>
+                <button class="btn-diff" data-level="extreme">Extrême</button>
+            </div>
+
+            <div class="info-tour">Tour actuel : <span id="tour-indicateur">BLANCS</span></div>
+
+            <table class="echiquier" id="plateau">
+                <tr>
+                    <td><div class="piece noir tour" data-type="tour" data-couleur="noir"></div></td>
+                    <td><div class="piece noir cavalier" data-type="cavalier" data-couleur="noir"></div></td>
+                    <td><div class="piece noir fou" data-type="fou" data-couleur="noir"></div></td>
+                    <td><div class="piece noir reine" data-type="reine" data-couleur="noir"></div></td>
+                    <td><div class="piece noir roi" data-type="roi" data-couleur="noir"></div></td>
+                    <td><div class="piece noir fou" data-type="fou" data-couleur="noir"></div></td>
+                    <td><div class="piece noir cavalier" data-type="cavalier" data-couleur="noir"></div></td>
+                    <td><div class="piece noir tour" data-type="tour" data-couleur="noir"></div></td>
+                </tr>
+                <tr>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                    <td><div class="piece noir pion" data-type="pion" data-couleur="noir"></div></td>
+                </tr>
+                
+                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+
+                <tr>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc pion" data-type="pion" data-couleur="blanc"></div></td>
+                </tr>
+                <tr>
+                    <td><div class="piece blanc tour" data-type="tour" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc cavalier" data-type="cavalier" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc fou" data-type="fou" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc reine" data-type="reine" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc roi" data-type="roi" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc fou" data-type="fou" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc cavalier" data-type="cavalier" data-couleur="blanc"></div></td>
+                    <td><div class="piece blanc tour" data-type="tour" data-couleur="blanc"></div></td>
+                </tr>
+            </table>
+        </section>
+
+    </div>
+    <script src="../script/script.js"></script>
+
+    <footer>
+        <p>
+            &copy; 2026 Lillian LACHIZE - 
+            <a href="https://www.linkedin.com/in/lillian-lachize/" target="_blank">Me retrouver sur LinkedIn</a>
+        </p>
+    </footer>
+    <div id="ecran-victoire" class="modal-victoire">
+        <div class="contenu-victoire">
+            <h2 id="texte-victoire">Victoire !</h2>
+            <button onclick="location.reload()" class="btn-rejouer">Rejouer</button>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -452,7 +452,13 @@ function gameLoop() {
 
 // Événements clavier
 function setupKeyboardEvents() {
-    document.addEventListener('keydown', e => keys[e.code] = true);
+    document.addEventListener('keydown', e => {
+        // Empêche la page de défiler avec les flèches / espace pendant la partie
+        if (gameState === 'PLAYING' && ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) {
+            e.preventDefault();
+        }
+        keys[e.code] = true;
+    });
     document.addEventListener('keyup', e => keys[e.code] = false);
 
     document.addEventListener('keydown', (e) => {

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="../img/iconne.ico" />
+    <title>| Forest Survival - Lillian Lachize |</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/style-echecs.css">
+</head>
+<body>
+
+    <header>
+        <img src="../img/photo-LillianV2.png" alt="Photo de Lillian Lachize" class="profile-photo">
+        <h1>Lillian Lachize</h1>
+        <div class="subtitle">Étudiant en BTS SIO - Option SISR – Réseaux & Cybersécurité</div>
+
+        <div class="alert-box">
+            🚀 À la recherche de connaissances, <br> principalement dans le milieu informatique afin d'étoffer mes compétences.
+        </div>
+
+        <div class="contact-info">
+            <span>🔙 <a href="../index.html">Accueil </a></span>
+            <span>📨 <a href="mailto:lillianlachize.fr@gmail.com">
+            lillianlachize.fr@gmail.com</a></span>
+            <span>📞 07.67.98.51.58</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/lillian-lachize/" target="_blank">Mon LinkedIn</a></span>
+        </div>
+    </header>
+    <br>
+        <section class="section-gaming" class="section">
+            <h2>Projet TP : Forest Survival</h2>
+            <p style="margin-bottom: 20px;">
+                Un jeu de survie développé initialement en Python, porté sur le Web.
+                <a href="../script/Forest%20Survival.zip" download="Forest Survival.zip">Télécharger le jeu en python</a>
+            </p>
+            
+            <div id="gameContainer">
+                <canvas id="gameCanvas" width="800" height="600"></canvas>
+                <div id="ui-layer">
+                    <div id="ui-title">FOREST SURVIVAL</div>
+                    <div id="ui-subtitle">Survivez à l'apocalypse zombie!</div>
+                    <div class="level-buttons">
+                        <button class="level-btn" id="levelBtn1">Niveau 1</button>
+                        <button class="level-btn" id="levelBtn2">Niveau 2</button>
+                        <button class="level-btn" id="levelBtn3">Niveau 3</button>
+                    </div>
+                    <!-- Changement ici : ID "ui-desc" au lieu de "ui-subtitle" -->
+                    <div id="ui-desc" style="font-size: 16px; margin-bottom: 20px; color: #aaa;">
+                        Collectez toutes les rations pour survivre. Évitez les zombies ou trouvez une arme!
+                    </div>
+                    <button id="ui-btn">Jouer</button>
+                </div>
+            </div>
+        </section>
+        
+
+    <script src="../script/forest%20survival.js"></script>
+
+    <footer>
+        <p>
+            &copy; 2026 Lillian LACHIZE - 
+            <a href="https://www.linkedin.com/in/lillian-lachize/" target="_blank">Me retrouver sur LinkedIn</a>
+        </p>
+    </footer>
+    <div id="ecran-victoire" class="modal-victoire">
+        <div class="contenu-victoire">
+            <h2 id="texte-victoire">Victoire !</h2>
+            <button onclick="location.reload()" class="btn-rejouer">Rejouer</button>
+        </div>
+    </div>
+
+</body>
+</html>

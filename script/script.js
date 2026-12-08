@@ -19,31 +19,6 @@
             });
 
             /* =========================================
-               1. LOGIQUE DE LA CALCULATRICE
-               ========================================= */
-            const ecran = document.querySelector('.ecran');
-            document.querySelectorAll('table.calculatrice td').forEach(touche => {
-                touche.addEventListener('click', function() {
-                    if (this.classList.contains('ecran')) return;
-                    const val = this.innerText;
-                    
-                    if (this.classList.contains('egal')) {
-                        try { ecran.innerText = eval(ecran.innerText.replace(/×/g, '*').replace(/÷/g, '/')); } 
-                        catch { ecran.innerText = "Erreur"; }
-                    } 
-                    else if (val === '←') {
-                        ecran.innerText = ecran.innerText.slice(0, -1) || '0';
-                    } 
-                    else if(val == 'c') {
-                        ecran.innerText = '0';
-                    }
-                    else {
-                        ecran.innerText = (ecran.innerText === '0' || ecran.innerText === 'Erreur') ? val : ecran.innerText + val;
-                    }
-                });
-            });
-
-            /* =========================================
                2. LOGIQUE JEU D'ÉCHECS (MOTEUR)
                ========================================= */
             
